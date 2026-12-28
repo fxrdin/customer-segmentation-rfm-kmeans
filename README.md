@@ -46,4 +46,4 @@ Run the cells in order. Review the cluster summary before running the naming fun
 
 ---
 
-[Fardin Islam Mahin](https://fardiiin.github.io/) · [More projects](https://fardiiin.github.io/#work)
+[Fardin Islam Mahin](https://fxrdin.github.io/) · [More projects](https://fxrdin.github.io/#work)
